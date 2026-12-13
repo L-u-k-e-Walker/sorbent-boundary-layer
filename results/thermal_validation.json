@@ -1,0 +1,73 @@
+{
+  "nusselt": {
+    "Pr": 0.7092069618320611,
+    "theta0_Pr": 0.29404778392781417,
+    "ratio_mid": 1.0120571295242187,
+    "wall_T_mid_C": 34.87660207845977
+  },
+  "isothermal_limit_max_rel_dev_t10_t50_t90": 3.102186075198965e-05,
+  "conservation_silica_adiabatic": [
+    {
+      "rtol": 0.04,
+      "steps": 109,
+      "F_end": 1.0003693791225912,
+      "vapour_closure_1s_to_end": 0.9889747500506519,
+      "heat_released_J_per_m": 8094.5581478087515,
+      "heat_to_air_J_per_m": 8090.464447592096,
+      "heat_still_stored_J_per_m": -0.18786885457982666,
+      "adsorbed_water_sensible_term_J_per_m": 83.9637626395026,
+      "energy_closure": 0.9890981904015815
+    },
+    {
+      "rtol": 0.01,
+      "steps": 205,
+      "F_end": 0.9997385169659845,
+      "vapour_closure_1s_to_end": 0.9968924780233724,
+      "heat_released_J_per_m": 8089.42111566592,
+      "heat_to_air_J_per_m": 8148.457802970585,
+      "heat_still_stored_J_per_m": 0.1337183667355772,
+      "adsorbed_water_sensible_term_J_per_m": 83.90462774752191,
+      "energy_closure": 0.9969423990020472
+    },
+    {
+      "rtol": 0.0025,
+      "steps": 382,
+      "F_end": 0.9994469983594758,
+      "vapour_closure_1s_to_end": 0.9990509794665561,
+      "heat_released_J_per_m": 8087.094209758783,
+      "heat_to_air_J_per_m": 8163.073479143242,
+      "heat_still_stored_J_per_m": 0.2823564805658968,
+      "adsorbed_water_sensible_term_J_per_m": 83.88631376956984,
+      "energy_closure": 0.9990571783007864
+    }
+  ],
+  "convergence_silica_adiabatic": [
+    {
+      "grid": "70x(45+16+3)",
+      "rtol": 0.02,
+      "t50": 224.00686772431266,
+      "t90": 873.5437686633264,
+      "Tsurf_max_C": 39.189731147370935,
+      "max_rel_dev_t": 0.0015301357746181354,
+      "dT_max_K": -0.024230450097434186
+    },
+    {
+      "grid": "100x(60+24+4)",
+      "rtol": 0.01,
+      "t50": 223.78574687122637,
+      "t90": 873.6244336288871,
+      "Tsurf_max_C": 39.21032108347589,
+      "max_rel_dev_t": 0.001437934856815981,
+      "dT_max_K": -0.003640513992479555
+    },
+    {
+      "grid": "150x(90+36+6)",
+      "rtol": 0.0025,
+      "t50": 223.71375055181505,
+      "t90": 874.8824576103018,
+      "Tsurf_max_C": 39.21396159746837,
+      "max_rel_dev_t": 0.0,
+      "dT_max_K": 0.0
+    }
+  ]
+}

@@ -7,3 +7,4 @@ dist/
 results/log_*.txt
 results/*.npz
 .ipynb_checkpoints/
+results/*.pkl
